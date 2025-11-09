@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Intérim – Trouvez ou proposez une mission simplement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Digital Intérim</h1>
+    <p>Simple. Rapide. Humain.<br>Pour les entreprises comme pour les candidats.</p>
+    <div class="cta-buttons">
+      <a href="#entreprise" class="button">Je cherche un intérimaire</a>
+      <a href="#candidat" class="button alt">Je cherche une mission</a>
+    </div>
+  </header>
+
+  <section id="entreprise" class="form-section">
+    <h2>Vous êtes une entreprise ?</h2>
+    <p>Recevez rapidement un profil qualifié. Nous nous chargeons de tout.</p>
+    <form>
+      <input type="text" name="tva" placeholder="Numéro de TVA (ex: BE0123456789)" required>
+      <input type="email" name="email" placeholder="Votre adresse e-mail" required>
+      <textarea name="besoin" placeholder="Décrivez brièvement votre besoin"></textarea>
+      <button type="submit">Envoyer ma demande</button>
+    </form>
+  </section>
+
+  <section id="candidat" class="form-section alt-bg">
+    <h2>Vous cherchez une mission ?</h2>
+    <p>Faites le premier pas en moins de 60 secondes.</p>
+    <form>
+      <input type="text" name="num_national" placeholder="Numéro national (ex: 00.00.00-000.00)" required>
+      <input type="text" name="nom" placeholder="Votre nom complet" required>
+      <input type="text" name="competence" placeholder="Votre métier / compétence clé" required>
+      <button type="submit">Proposer ma candidature</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Digital Intérim – Une initiative de Dubois & Partners</p>
+  </footer>
+</body>
+</html>
